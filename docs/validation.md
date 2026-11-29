@@ -142,3 +142,27 @@ Primary criterion (B, trametinib, L = 3) **not met**; met in 0 of 3 drugs for B,
 on these data. The one "met" cell (D, SCH772984) is one of 9 descriptive cells, was not reproduced by B or C on the same drug, and its other lengths do not
 agree (L = 2: H(-1) p = 0.311, H(+1) p = 0.022). Not corrected for multiple looks. The two datasets (A375) and two estimator families used here did not
 establish recovery of the drug target; this is also not independent of the first phosphoproteomics run (same data).
+
+## Second phosphoproteomics dataset: selumetinib in colon cancer lines (protocol `docs/phospho_protocol_3.md`, committed before running; amendment A1 also before running)
+
+Script `validation/phospho_crc_selumetinib.py`, output `validation/phospho_crc_selumetinib_console.txt`, `..._results.csv`.
+Data: van Bentum et al., Nat Commun 2025 (PXD050961), HCT116 / DLD-1 / Caco2, selumetinib (MEKi) or DMSO ~3.5 h, then BSA control or growth factors 30 min;
+4,053-4,630 sites per line after annotation; 2-3 MEKi units per line (control mean subtracted); sample layout verified by reproducing the authors'
+contrasts (max difference 1e-14). Estimator B (KSEA z, kinase.com kinases), 15 observed kinases, null of 2,000 reach-matched random pairs, seed 20261130.
+
+Deviation (reported as such): the pre-specified gate (MAPK1/3 activation-loop sites) could not be evaluated, because those sites are not in the global
+phosphoproteome (0 sites quantified in all three lines). Amendment A1 (committed before any kinase score was computed) replaced it with a gate on ERK substrate
+sites: 102-114 quantified sites per line, median change -0.0126 to -0.0234 log2 units (negative in all lines, so all three passed). The effect is small.
+
+Facts (primary: unstimulated BSA units, estimator B, L = 3; share of random pairs as good):
+| line | units | MEK(-1) of observed | share | MEK(+1) | share | criterion |
+|---|---|---|---|---|---|---|
+| HCT116 | 3 | 21 / 45 | 0.028 | 12 | 0.1215 | met |
+| DLD-1 | 3 | 12 / 45 | 0.090 | 9 | 0.195 | not met |
+| Caco2 | 2 | 8 / 30 | 0.0605 | 6 | 0.1555 | not met |
+Criterion met in 1 of 3 lines; the protocol required >= 2: **not established**.
+Descriptive (not claims): at L = 2 MEK(-1) was better than random in all three lines (p = 0.0045, 0.010, 0.019; GF-stimulated 0.007, 0.014, 0.023) while MEK(+1)
+explained none (0 of 45 / 45 / 30); estimator C at L = 3: p = 0.097, 0.046, 0.0605. Unlimited path length: all hypotheses explain all or nearly all (p = 1.0).
+Interpretation (exploratory): a depth-2 sign-specific pattern appears in this dataset in all three lines, but it was not the primary criterion, the lines share
+one lab, one PKN and one prior-knowledge source, and the same depth gave no MEK signal in the A375 trametinib data (L = 2: MEK(-1) 3 vs 3). It would need a new
+pre-registered test on further data before any claim.

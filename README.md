@@ -103,12 +103,17 @@ observations), UNREACHABLE, NO_OBSERVATIONS, INCOMPLETE.
   Repeating the test with kinase-only lists and two other estimators (KSEA z-score, rank-sum; pre-registered second protocol) did not change
   the outcome: primary criterion again not met (KSEA, trametinib: share 0.090 vs needed < 0.05), 0 of 3 drugs with KSEA. One of nine secondary
   cells (rank-sum, SCH772984) met it and was not reproduced by the other estimators.
+  A second, independent phosphoproteomics dataset (selumetinib in HCT116, DLD-1, Caco2; pre-registered protocol 3 with one amendment because the
+  ERK activation-loop sites were not measured) met the criterion in 1 of 3 cell lines (HCT116 share 0.028; DLD-1 0.090; Caco2 0.0605), below the
+  required 2 of 3: not established. At path length 2 MEK -1 beat random in all three lines while MEK +1 explained none, but that was a secondary,
+  exploratory pattern not seen with the A375 trametinib data.
   Caveat: the kinase scores and the PKN share prior knowledge, so this test is not independent of the pathway.
-- **Not tested:** other TF-activity methods, other phospho datasets, phosphosite-level nodes, other PKNs, more datasets, any clinical or drug-response use.
+- **Not tested:** other TF-activity methods, other kinases/drugs/time points in phospho data, phosphosite-level nodes, other PKNs, more datasets, any clinical or drug-response use.
 - Details, numbers and the pre-registered protocol: [docs/validation.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/validation.md),
   [docs/replication_protocol.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/replication_protocol.md),
   [docs/phospho_protocol.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/phospho_protocol.md),
   [docs/phospho_protocol_2.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/phospho_protocol_2.md),
+  [docs/phospho_protocol_3.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/phospho_protocol_3.md),
   [docs/benchmarks.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/benchmarks.md).
 
 ## Citation

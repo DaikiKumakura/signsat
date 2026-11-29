@@ -1,0 +1,65 @@
+annotated single-phospho sequences with a unique site: 60912
+
+#### HCT116: sites 4609; samples {'DMSO_BSA': 3, 'MEKi_BSA': 3, 'DMSO_GF': 3, 'MEKi_GF': 3}
+original gate (A1: not evaluable if 0): activation-loop sites quantified = 0
+gate A1: ERK substrate sites quantified 105, median change -0.0156
+  BSA B: kinases defined 129, observed 15 ['RPS6KA4', 'RPS6KA5', 'PRKCG', 'RPS6KA1', 'PDK1', 'MAPK1', 'PAK1', 'MTOR', 'MAPK3', 'MAPK15', 'BRAF', 'CDK7', 'CSNK1A1', 'RPS6KA3', 'ROS1']; reach 12.0; null 2000
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'B', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 21, 'H(+1)': 12, 'null_median': 3.0, 'null_max': 33, 'null_n': 2000, 'p_ge_H(-1)': 0.028, 'p_ge_H(+1)': 0.1215}
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'B', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 18, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 21, 'null_n': 2000, 'p_ge_H(-1)': 0.0045, 'p_ge_H(+1)': 1.0}
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'B', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 24, 'H(+1)': 24, 'null_median': 9.0, 'null_max': 36, 'null_n': 2000, 'p_ge_H(-1)': 0.177, 'p_ge_H(+1)': 0.177}
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'B', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 36, 'H(+1)': 36, 'null_median': 36.0, 'null_max': 39, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+  BSA C: kinases defined 129, observed 15 ['RPS6KA3', 'RPS6KA1', 'BRAF', 'PRKCG', 'PAK1', 'PRKD1', 'MAPK15', 'PRKCE', 'ROS1', 'AKT1', 'RPS6KA4', 'PDK1', 'RPS6KA5', 'PRKCA', 'CSNK1A1']; reach 13.0; null 2000
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'C', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 15, 'H(+1)': 12, 'null_median': 3.0, 'null_max': 30, 'null_n': 2000, 'p_ge_H(-1)': 0.097, 'p_ge_H(+1)': 0.1695}
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'C', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 12, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 18, 'null_n': 2000, 'p_ge_H(-1)': 0.019, 'p_ge_H(+1)': 1.0}
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'C', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 27, 'H(+1)': 27, 'null_median': 9.0, 'null_max': 39, 'null_n': 2000, 'p_ge_H(-1)': 0.1395, 'p_ge_H(+1)': 0.1395}
+    {'line': 'HCT116', 'cond': 'BSA', 'method': 'C', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 39, 'H(+1)': 39, 'null_median': 39.0, 'null_max': 42, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+  GF B: kinases defined 121, observed 15 ['PDPK1', 'MAPK3', 'MAPK15', 'SGK1', 'MARK3', 'BRAF', 'MAPK1', 'HIPK2', 'VRK1', 'ATM', 'NUAK1', 'RPS6KA1', 'RPS6KA5', 'CDK6', 'MAPK14']; reach 13.0; null 2000
+    {'line': 'HCT116', 'cond': 'GF', 'method': 'B', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 15, 'H(+1)': 12, 'null_median': 3.0, 'null_max': 30, 'null_n': 2000, 'p_ge_H(-1)': 0.077, 'p_ge_H(+1)': 0.117}
+    {'line': 'HCT116', 'cond': 'GF', 'method': 'B', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 15, 'H(+1)': 3, 'null_median': 0.0, 'null_max': 15, 'null_n': 2000, 'p_ge_H(-1)': 0.007, 'p_ge_H(+1)': 0.218}
+    {'line': 'HCT116', 'cond': 'GF', 'method': 'B', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 36, 'H(+1)': 27, 'null_median': 9.0, 'null_max': 36, 'null_n': 2000, 'p_ge_H(-1)': 0.016, 'p_ge_H(+1)': 0.1335}
+    {'line': 'HCT116', 'cond': 'GF', 'method': 'B', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 39, 'H(+1)': 39, 'null_median': 39.0, 'null_max': 39, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+
+#### DLD-1: sites 4630; samples {'DMSO_BSA': 3, 'MEKi_BSA': 3, 'DMSO_GF': 2, 'MEKi_GF': 3}
+original gate (A1: not evaluable if 0): activation-loop sites quantified = 0
+gate A1: ERK substrate sites quantified 114, median change -0.0126
+  BSA B: kinases defined 121, observed 15 ['MAPK9', 'MARK3', 'RPS6KA5', 'CDK2', 'RPS6KA3', 'MAPK3', 'TTK', 'PRKCD', 'RPS6KA4', 'SGK1', 'MAPK1', 'DYRK2', 'NUAK1', 'ATR', 'MAPK10']; reach 15.0; null 2000
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'B', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 12, 'H(+1)': 9, 'null_median': 0.0, 'null_max': 33, 'null_n': 2000, 'p_ge_H(-1)': 0.09, 'p_ge_H(+1)': 0.195}
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'B', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 12, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 15, 'null_n': 2000, 'p_ge_H(-1)': 0.01, 'p_ge_H(+1)': 1.0}
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'B', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 27, 'H(+1)': 30, 'null_median': 9.0, 'null_max': 42, 'null_n': 2000, 'p_ge_H(-1)': 0.133, 'p_ge_H(+1)': 0.089}
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'B', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 45, 'H(+1)': 45, 'null_median': 45.0, 'null_max': 45, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+  BSA C: kinases defined 121, observed 15 ['SGK1', 'MARK3', 'RPS6KA4', 'TTK', 'RPS6KA5', 'DYRK2', 'MAPK9', 'PRKCD', 'MAPK3', 'NUAK1', 'RPS6KA1', 'BCR', 'RPS6KA3', 'PIM2', 'MAPK12']; reach 15.0; null 2000
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'C', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 15, 'H(+1)': 9, 'null_median': 3.0, 'null_max': 30, 'null_n': 2000, 'p_ge_H(-1)': 0.046, 'p_ge_H(+1)': 0.1785}
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'C', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 12, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 15, 'null_n': 2000, 'p_ge_H(-1)': 0.006, 'p_ge_H(+1)': 1.0}
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'C', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 27, 'H(+1)': 30, 'null_median': 9.0, 'null_max': 42, 'null_n': 2000, 'p_ge_H(-1)': 0.123, 'p_ge_H(+1)': 0.0825}
+    {'line': 'DLD-1', 'cond': 'BSA', 'method': 'C', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 45, 'H(+1)': 45, 'null_median': 45.0, 'null_max': 45, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+  GF B: kinases defined 124, observed 15 ['MAPK15', 'MAPK14', 'MAPK6', 'RPS6KA3', 'EGFR', 'MARK3', 'MAPK3', 'AKT3', 'MAP3K7', 'BUB1', 'MAPK1', 'PAK1', 'MTOR', 'MAPK9', 'CDK4']; reach 13.0; null 2000
+    {'line': 'DLD-1', 'cond': 'GF', 'method': 'B', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 15, 'H(+1)': 6, 'null_median': 3.0, 'null_max': 33, 'null_n': 2000, 'p_ge_H(-1)': 0.067, 'p_ge_H(+1)': 0.353}
+    {'line': 'DLD-1', 'cond': 'GF', 'method': 'B', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 12, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 15, 'null_n': 2000, 'p_ge_H(-1)': 0.014, 'p_ge_H(+1)': 1.0}
+    {'line': 'DLD-1', 'cond': 'GF', 'method': 'B', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 30, 'H(+1)': 27, 'null_median': 9.0, 'null_max': 39, 'null_n': 2000, 'p_ge_H(-1)': 0.068, 'p_ge_H(+1)': 0.127}
+    {'line': 'DLD-1', 'cond': 'GF', 'method': 'B', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 39, 'H(+1)': 39, 'null_median': 39.0, 'null_max': 39, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+
+#### Caco2: sites 4053; samples {'DMSO_BSA': 3, 'MEKi_BSA': 2, 'DMSO_GF': 3, 'MEKi_GF': 3}
+original gate (A1: not evaluable if 0): activation-loop sites quantified = 0
+gate A1: ERK substrate sites quantified 102, median change -0.0234
+  BSA B: kinases defined 112, observed 15 ['CDK6', 'RPS6KA5', 'CAMK4', 'AKT2', 'RPS6KA4', 'MAPK10', 'PDK1', 'CDK5', 'MAP3K8', 'CDK1', 'CSNK1A1', 'MAPK1', 'CDC7', 'RPS6KA1', 'PRKAA2']; reach 14.0; null 2000
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'B', 'L': 3, 'units': 2, 'observed_total': 30, 'H(-1)': 8, 'H(+1)': 6, 'null_median': 0.0, 'null_max': 16, 'null_n': 2000, 'p_ge_H(-1)': 0.0605, 'p_ge_H(+1)': 0.1555}
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'B', 'L': 2, 'units': 2, 'observed_total': 30, 'H(-1)': 6, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 8, 'null_n': 2000, 'p_ge_H(-1)': 0.019, 'p_ge_H(+1)': 1.0}
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'B', 'L': 4, 'units': 2, 'observed_total': 30, 'H(-1)': 16, 'H(+1)': 14, 'null_median': 4.0, 'null_max': 26, 'null_n': 2000, 'p_ge_H(-1)': 0.104, 'p_ge_H(+1)': 0.152}
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'B', 'L': 'inf', 'units': 2, 'observed_total': 30, 'H(-1)': 28, 'H(+1)': 28, 'null_median': 28.0, 'null_max': 30, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+  BSA C: kinases defined 112, observed 15 ['MAPK10', 'CAMK4', 'MAP3K8', 'PRKACA', 'PDK1', 'CDC7', 'RPS6KA1', 'AKT2', 'CDK6', 'RPS6KA4', 'CDK1', 'RPS6KA5', 'PRKCB', 'MAPK1', 'MTOR']; reach 15.0; null 2000
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'C', 'L': 3, 'units': 2, 'observed_total': 30, 'H(-1)': 10, 'H(+1)': 6, 'null_median': 2.0, 'null_max': 20, 'null_n': 2000, 'p_ge_H(-1)': 0.0605, 'p_ge_H(+1)': 0.196}
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'C', 'L': 2, 'units': 2, 'observed_total': 30, 'H(-1)': 6, 'H(+1)': 0, 'null_median': 0.0, 'null_max': 14, 'null_n': 2000, 'p_ge_H(-1)': 0.0255, 'p_ge_H(+1)': 1.0}
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'C', 'L': 4, 'units': 2, 'observed_total': 30, 'H(-1)': 16, 'H(+1)': 16, 'null_median': 6.0, 'null_max': 28, 'null_n': 2000, 'p_ge_H(-1)': 0.1775, 'p_ge_H(+1)': 0.1775}
+    {'line': 'Caco2', 'cond': 'BSA', 'method': 'C', 'L': 'inf', 'units': 2, 'observed_total': 30, 'H(-1)': 30, 'H(+1)': 30, 'null_median': 30.0, 'null_max': 30, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+  GF B: kinases defined 110, observed 15 ['MAPK3', 'AURKA', 'VRK1', 'RPS6KA1', 'MAPK11', 'CDK5', 'MAPK1', 'CDK6', 'MAPK9', 'MAPK14', 'MAPK8', 'MARK3', 'NEK6', 'INSR', 'RPS6KA4']; reach 15.0; null 2000
+    {'line': 'Caco2', 'cond': 'GF', 'method': 'B', 'L': 3, 'units': 3, 'observed_total': 45, 'H(-1)': 9, 'H(+1)': 12, 'null_median': 3.0, 'null_max': 30, 'null_n': 2000, 'p_ge_H(-1)': 0.199, 'p_ge_H(+1)': 0.1135}
+    {'line': 'Caco2', 'cond': 'GF', 'method': 'B', 'L': 2, 'units': 3, 'observed_total': 45, 'H(-1)': 9, 'H(+1)': 3, 'null_median': 0.0, 'null_max': 15, 'null_n': 2000, 'p_ge_H(-1)': 0.023, 'p_ge_H(+1)': 0.217}
+    {'line': 'Caco2', 'cond': 'GF', 'method': 'B', 'L': 4, 'units': 3, 'observed_total': 45, 'H(-1)': 18, 'H(+1)': 27, 'null_median': 9.0, 'null_max': 42, 'null_n': 2000, 'p_ge_H(-1)': 0.2785, 'p_ge_H(+1)': 0.0875}
+    {'line': 'Caco2', 'cond': 'GF', 'method': 'B', 'L': 'inf', 'units': 3, 'observed_total': 45, 'H(-1)': 45, 'H(+1)': 45, 'null_median': 45.0, 'null_max': 45, 'null_n': 2000, 'p_ge_H(-1)': 1.0, 'p_ge_H(+1)': 1.0}
+
+cell lines passing the gate: ['HCT116', 'DLD-1', 'Caco2']
+PRIMARY HCT116: p(MEK-1)=0.028 p(MEK+1)=0.1215 -> MET
+PRIMARY DLD-1: p(MEK-1)=0.09 p(MEK+1)=0.195 -> not met
+PRIMARY Caco2: p(MEK-1)=0.0605 p(MEK+1)=0.1555 -> not met
+
+criterion met in 1 of 3 cell lines (needed >= 2): NOT established
