@@ -11,7 +11,7 @@ Status: **0.1.0.dev0, early development** (not released, not on PyPI).
 OmniPath), unrestricted signed paths explain almost anything: 99.9% of reachable (source, node) pairs on SIGNOR are reachable with
 both signs, so real and sign-shuffled TF states behave identically and every hypothesis explains every reachable TF. Recovery of a
 known drug target beyond chance was seen once (MEK inhibitor, paths of at most 2-3 edges) and was **not replicated**: a
-pre-registered test on a second dataset (BRAF inhibitor) and a pre-registered phosphoproteomics test (three kinase inhibitors, three estimators) both failed. See [Validation and limitations](#validation-and-limitations).
+pre-registered test on a second TF dataset (BRAF inhibitor) and three pre-registered phosphoproteomics tests (two datasets, four kinase inhibitors, three estimators) did not meet their criteria. See [Validation and limitations](#validation-and-limitations).
 
 Where it is informative: networks or edge sets in which feedback and crosstalk are limited (for example transcription-factor
 regulation edges only, 4.5% ambiguous pairs), hand-curated pathway models, and sanity checks of a proposed explanation (does a
