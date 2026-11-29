@@ -37,3 +37,13 @@ Fixed analysis (deviations will be reported):
 8. Limitations stated in advance: same PKN and enzyme-substrate prior knowledge as before (not independent of the MAPK pathway); unmatched
    replicates (control mean is subtracted); 2-3 units per cell line; HCT116 and DLD-1 are KRAS-mutant, where MEK inhibition can be buffered by
    feedback; phosphosite positions come from the authors' table.
+
+## Amendment A1 (2026-11-29; written after the original gate returned "0 sites quantified" in all three lines, and BEFORE any kinase score or hypothesis test was run)
+
+Fact: the MAPK1/MAPK3 activation-loop sites of item 3 are not in the global phosphoproteome tables (checked by sequence search in the three tables
+and in the spike-in library); the original gate therefore could not be evaluated, and by item 3 as written the dataset would be reported as not
+usable. Since this is a lack of the positive-control sites and not evidence about the drug effect, the gate is replaced by a gate on the drug's
+known effect that the data can show: the median, over all quantified ERK substrate sites (OmniPath substrates of MAPK1 or MAPK3, at least 5
+quantified), of the mean primary-unit change must be negative. A cell line failing this gate is excluded; if fewer than 2 pass, the dataset is
+reported as not usable. Everything else in the protocol is unchanged. The original gate result (0 sites in all three lines) is reported as is.
+Also corrected: the wording "Supplementary Data 9... file MOESM12" in the data paragraph means the files MOESM12/13/14 (HCT116/DLD-1/Caco2).
