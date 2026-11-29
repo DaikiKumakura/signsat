@@ -95,19 +95,22 @@ observations), UNREACHABLE, NO_OBSERVATIONS, INCOMPLETE.
 - **Mechanism recovery (not established):** with `max_path_length` 2-3 the known MEK action explained more TF changes than reach-matched
   random targets (exploratory, one dataset). A pre-registered replication on BRAF-inhibitor-treated A375 cells (GSE325686) failed: BRAF -1 and
   BRAF +1 explained the same number of TFs and 22.6% of random nodes did as well or better.
-- **Phosphoproteomics (pre-registered, not met):** A375 cells, 30 min, dabrafenib / trametinib / SCH772984 (PXD013923), kinase activities from
-  OmniPath kinase-substrate pairs, 15 observed kinases per drug, path length 3. Primary criterion (trametinib: MEK -1 beats reach-matched random
-  pairs, MEK +1 does not): MEK -1 explained 12 of 45 kinase states, share of random pairs as good = 0.0595 (needs < 0.05); met in 0 of 3 drugs.
-  Dabrafenib: BRAF -1 and +1 identical (6 and 6). SCH772984: both signs significant (p = 0.001 and 0.0035). A sign-specific result at
-  length 2 for SCH772984 (p = 0.0005 vs 0.0855) was secondary and is not claimed. With unrestricted paths everything is explained (p = 1.0).
-  Repeating the test with kinase-only lists and two other estimators (KSEA z-score, rank-sum; pre-registered second protocol) did not change
-  the outcome: primary criterion again not met (KSEA, trametinib: share 0.090 vs needed < 0.05), 0 of 3 drugs with KSEA. One of nine secondary
-  cells (rank-sum, SCH772984) met it and was not reproduced by the other estimators.
-  A second, independent phosphoproteomics dataset (selumetinib in HCT116, DLD-1, Caco2; pre-registered protocol 3 with one amendment because the
-  ERK activation-loop sites were not measured) met the criterion in 1 of 3 cell lines (HCT116 share 0.028; DLD-1 0.090; Caco2 0.0605), below the
-  required 2 of 3: not established. At path length 2 MEK -1 beat random in all three lines while MEK +1 explained none, but that was a secondary,
-  exploratory pattern not seen with the A375 trametinib data.
-  Caveat: the kinase scores and the PKN share prior knowledge, so this test is not independent of the pathway.
+- **Phosphoproteomics (three pre-registered tests, none met):** kinase activities from OmniPath kinase-substrate pairs, 15 observed kinases,
+  paths of at most 3 edges, null of 2,000 reach-matched random hypotheses. Criterion: the known drug action (-1) beats the null (share of
+  random hypotheses as good < 0.05) and the wrong direction (+1) does not.
+
+  | test | data | result at path length 3 | criterion |
+  |---|---|---|---|
+  | 1 | A375, 30 min, trametinib (MEK) | MEK -1 explained 12/45, share 0.0595; +1 share 0.4565 | not met |
+  | 1 | same data, dabrafenib (BRAF) / SCH772984 (ERK) | BRAF -1 and +1 both 6/45; ERK both signs significant (0.001 / 0.0035) | not met |
+  | 2 | same data, KSEA z-score and rank-sum estimators, kinases only | KSEA trametinib share 0.090; 0 of 3 drugs with KSEA; one of nine secondary cells met it, not reproduced | not met |
+  | 3 | colon lines, 3.5 h selumetinib (HCT116, DLD-1, Caco2) | shares 0.028 / 0.090 / 0.0605; +1 shares 0.12 / 0.20 / 0.16 | met in 1 of 3 lines (2 required) |
+
+  Test 3 needed one amendment (committed before running): the ERK activation-loop sites were not measured, so the gate used ERK substrate sites
+  (median change only -0.013 to -0.023 log2). At path length 2 MEK -1 beat random in all three colon lines while MEK +1 explained none, but this
+  was secondary and exploratory, the lines share one lab, PKN and prior knowledge, and it was absent in the A375 trametinib data. With
+  unrestricted paths every hypothesis explains everything (p = 1.0 in all tests). Caveat: kinase scores and the PKN share prior knowledge, so
+  these tests are not independent of the pathway.
 - **Not tested:** other TF-activity methods, other kinases/drugs/time points in phospho data, phosphosite-level nodes, other PKNs, more datasets, any clinical or drug-response use.
 - Details, numbers and the pre-registered protocol: [docs/validation.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/validation.md),
   [docs/replication_protocol.md](https://github.com/DaikiKumakura/signsat/blob/main/docs/replication_protocol.md),
