@@ -85,3 +85,8 @@ PKN restriction beyond the mechanism filters in parity_ambiguity.py, multiplicit
 Protocol committed first (7b5994c), then run unchanged. Primary criterion not met (BRAF -1 and +1 both explain 8/60; random-node share 22.6%).
 The max_path_length benefit is withdrawn as established. Open: other datasets with immediate-early TF readouts (short time points),
 more replicates, a TF-activity method that targets the immediate MAPK TFs, kinase-substrate based (phospho) readouts instead of TF scores.
+
+## 2026-11-28/29 - phosphoproteomics tests (three pre-registered, none met)
+Protocols committed before running: `docs/phospho_protocol.md` (A375, PXD013923), `_2.md` (KSEA / rank-sum estimators, kinases only), `_3.md` (+ amendment A1;
+selumetinib in HCT116/DLD-1/Caco2, PXD050961). Primary criteria not met (0 of 3 drugs; 0 of 3 drugs with KSEA; 1 of 3 cell lines, 2 required).
+README restructured with a results table. Full record of the session, numbers and next candidates: `docs/session-log-2026-11-29.md`.
