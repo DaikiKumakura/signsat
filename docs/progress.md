@@ -90,3 +90,8 @@ more replicates, a TF-activity method that targets the immediate MAPK TFs, kinas
 Protocols committed before running: `docs/phospho_protocol.md` (A375, PXD013923), `_2.md` (KSEA / rank-sum estimators, kinases only), `_3.md` (+ amendment A1;
 selumetinib in HCT116/DLD-1/Caco2, PXD050961). Primary criteria not met (0 of 3 drugs; 0 of 3 drugs with KSEA; 1 of 3 cell lines, 2 required).
 README restructured with a results table. Full record of the session, numbers and next candidates: `docs/session-log-2026-11-29.md`.
+
+## 2026-11-30 - development stopped
+The author decided to stop development. No further tests, features or releases are planned. The code, tests,
+pre-registered protocols and results stay as they are. The open candidates listed above and in
+`docs/session-log-2026-11-29.md` are not pursued.

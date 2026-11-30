@@ -2,7 +2,7 @@
 
 A SAT-based tool for checking whether observed transcription-factor (TF) changes can be explained, all at once, by sign-consistent
 paths in a signed prior-knowledge network (PKN), and for listing the possible and necessary edges of such explanations.
-Status: **0.1.0.dev0, early development** (not released, not on PyPI).
+Status: **0.1.0.dev0; development stopped on 2026-11-30** (not released, not on PyPI).
 
 **What it is:** an exact consistency and explainability checker for small, sparse or hand-restricted signed networks
 (SAT/UNSAT per sample with the minimal conflicting observations, Possible / Necessary edges, queries on a drug-action hypothesis).
