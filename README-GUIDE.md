@@ -70,7 +70,7 @@ tested. Visualisation and caching beyond identical TF patterns are not implement
 
 ## Citation
 
-Kumakura, D. *signsat* [Software]. [GitHub repository](https://github.com/DaikiKumakura/signsat).
+Kumakura, D. (n.d.). *signsat* [Computer software]. GitHub. [https://github.com/DaikiKumakura/signsat](https://github.com/DaikiKumakura/signsat)
 
 ## License
 

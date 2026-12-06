@@ -121,7 +121,7 @@ observations), UNREACHABLE, NO_OBSERVATIONS, INCOMPLETE.
 
 ## Citation
 
-Kumakura, D. *signsat* [Software]. [GitHub repository](https://github.com/DaikiKumakura/signsat).
+Kumakura, D. (n.d.). *signsat* [Computer software]. GitHub. [https://github.com/DaikiKumakura/signsat](https://github.com/DaikiKumakura/signsat)
 
 ## License
 
